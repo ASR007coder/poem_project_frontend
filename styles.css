@@ -1,0 +1,46 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+input, button {
+    font-size: 1rem;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+button {
+    background-color: #007aff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:disabled {
+    background-color: #999;
+}
+#result-container {
+    margin-top: 25px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #eee;
+}
+#poem-result {
+    font-style: italic;
+    white-space: pre-wrap; /* This respects the 4 lines of the poem */
+    line-height: 1.6;
+}

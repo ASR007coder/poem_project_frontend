@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Poem Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>AI Poem Generator</h1>
+
+    <form id="poem-form">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" placeholder="e.g., Ada" required>
+        
+        <label for="topic">Poem Topic:</label>
+        <input type="text" id="topic" placeholder="e.g., a curious cat" required>
+        
+        <button type="submit" id="submit-btn">Generate Poem</button>
+    </form>
+    
+    <div id="result-container">
+        <h3>Your Poem:</h3>
+        <p id="poem-result">...your poem will appear here...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
